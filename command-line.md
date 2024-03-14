@@ -1,4 +1,4 @@
-Welcome to the command wiki!
+
 ![1](https://github.com/ciikaldanrobi/command/assets/162525409/3ba04378-afe5-4665-a6c3-7563492493d7)
 ![2](https://github.com/ciikaldanrobi/command/assets/162525409/d39ccea5-54dd-4d30-9ba6-b57c2c76b29e)
 ![3](https://github.com/ciikaldanrobi/command/assets/162525409/7b1fdf3e-814f-48c1-bb8c-504e8772166a)
