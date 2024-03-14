@@ -1,0 +1,11 @@
+Welcome to the command wiki!
+![1](https://github.com/ciikaldanrobi/command/assets/162525409/3ba04378-afe5-4665-a6c3-7563492493d7)
+![2](https://github.com/ciikaldanrobi/command/assets/162525409/d39ccea5-54dd-4d30-9ba6-b57c2c76b29e)
+![3](https://github.com/ciikaldanrobi/command/assets/162525409/7b1fdf3e-814f-48c1-bb8c-504e8772166a)
+![4](https://github.com/ciikaldanrobi/command/assets/162525409/8055579f-2ada-4007-895d-1530bfb03de0)
+![5](https://github.com/ciikaldanrobi/command/assets/162525409/2cf4edea-fe04-487b-80d7-b5b6f3db40c0)
+![6](https://github.com/ciikaldanrobi/command/assets/162525409/fc4981f7-a7e4-4f55-8820-e8a31958b96c)
+![7](https://github.com/ciikaldanrobi/command/assets/162525409/ba310c5f-2d25-4c61-962b-67b522f3406e)
+![8](https://github.com/ciikaldanrobi/command/assets/162525409/dfd31ade-60ac-4ab5-ac97-7b074c5b4938)
+![9](https://github.com/ciikaldanrobi/command/assets/162525409/ff8b56e6-4415-4d07-b44f-1996aa70a20a)
+![0](https://github.com/ciikaldanrobi/command/assets/162525409/b3fe5344-e4ab-48b4-b622-b17f435d6152)
